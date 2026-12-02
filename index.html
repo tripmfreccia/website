@@ -1,264 +1,180 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="vi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HK JINXIN DEVELOPMENT LIMITED | Mobile App &amp; Game Developer</title>
-<meta name="description" content="HK JINXIN DEVELOPMENT LIMITED (香港錦鑫發展有限公司) is a Hong Kong technology company specializing in the development and publishing of mobile apps and games for a global audience.">
-<link rel="canonical" href="https://hkjixin.com/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freccia Mobile — Like it do it for a better life</title>
+<meta name="description" content="Freccia Mobile phát triển các ứng dụng di động thông minh, đơn giản và hiệu quả, nâng tầm chất lượng cuộc sống.">
+<link rel="canonical" href="https://www.freccialtd.com/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="HK JINXIN DEVELOPMENT LIMITED">
-<meta property="og:description" content="A Hong Kong technology company specializing in mobile apps and games.">
-<meta property="og:url" content="https://hkjixin.com/">
-<meta property="og:image" content="https://hkjixin.com/assets/og.png">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:title" content="Freccia Mobile — Like it do it for a better life">
+<meta property="og:description" content="Ứng dụng di động thông minh, đơn giản, hiệu quả cho cuộc sống hằng ngày.">
+<meta property="og:image" content="https://www.freccialtd.com/assets/img/banner.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="assets/img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"HK JINXIN DEVELOPMENT LIMITED","alternateName":"香港錦鑫發展有限公司","url":"https://hkjixin.com","logo":"https://hkjixin.com/assets/logo-full-dark.png","email":"jinxhk.ltd@gmail.com","telephone":"+84 87 905 3359","foundingDate":"2024-01-16","address":{"@type":"PostalAddress","streetAddress":"Room A27, 24/F, Prince Industrial Building, 706 Prince Edward Road East","addressLocality":"San Po Kong, Kowloon","addressCountry":"HK"}}
-</script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-<header class="nav" id="nav">
-  <div class="wrap">
-    <a class="brand" href="#top" aria-label="HK JINXIN home">
-      <img class="b-light" src="assets/mark-light.png" alt="">
-      <img class="b-dark" src="assets/mark-dark.png" alt="">
-      <span>JINXIN</span>
-    </a>
-    <nav class="links" id="links">
-      <a href="#about">About</a>
-      <a href="#what-we-do">What We Do</a>
-      <a href="#partners">Partners</a>
-      <a href="#principles">Principles</a>
-      <a href="#contact" class="cta">Contact Us</a>
+<header class="header" id="header">
+  <div class="header__in">
+    <a class="header__logo" href="#top" aria-label="Freccia — Trang chủ"><img src="assets/img/logo.png" alt="Freccia"></a>
+    <nav class="nav" id="nav" aria-label="Menu chính">
+      <a href="#top" data-i18n="nav.home">Trang chủ</a>
+      <a href="#mission" data-i18n="nav.mission">Sứ mệnh</a>
+      <a href="#direction" data-i18n="nav.direction">Định hướng</a>
+      <a href="#partners" data-i18n="nav.partners">Đối tác</a>
+      <a href="refund-policy.html" data-i18n="nav.refund">Chính sách hoàn tiền</a>
+      <a href="privacy-policy.html" data-i18n="nav.privacy">Quyền riêng tư</a>
     </nav>
-    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    <div class="header__right">
+      <div class="lang" role="group" aria-label="Ngôn ngữ">
+        <button type="button" data-lang="vi" class="on">VI</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+      <a class="phone" href="tel:0792582126" aria-label="Gọi 0792 582 126">
+        <span class="phone__ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></span>
+        <span><span data-i18n="contact">Liên hệ</span> 0792582126</span>
+      </a>
+      <button class="burger" id="burger" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="nav">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
   </div>
 </header>
 
-<main id="top">
+<main>
   <!-- HERO -->
-  <div class="hero">
-    <div class="grid-lines"></div>
-    <div class="wrap">
-      <div>
-        <div class="eyebrow rv">Technology · Apps &amp; Games</div>
-        <h1 class="rv">Building apps and games for people everywhere.</h1>
-        <p class="lead rv">HK JINXIN DEVELOPMENT LIMITED is a technology company specializing in mobile apps and games — products that are simple to use, built to last, and respectful of every user's privacy.</p>
-        <div class="actions rv">
-          <a class="btn btn-light" href="#about">Discover JINXIN →</a>
-          <a class="btn btn-ghost" href="#contact">Get in touch</a>
-        </div>
+  <section class="hero" id="top">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="hero__img" aria-hidden="true"><img id="heroImg" src="assets/img/banner.webp" alt="" width="1440" height="1024" fetchpriority="high"></div>
+    <canvas class="fx-canvas" data-particles="hero" aria-hidden="true"></canvas>
+    <div class="hero__content">
+      <h1><span class="w intro green" style="animation-delay:.15s">FRECCIA</span> <span class="w intro" style="animation-delay:.3s">MOBILE</span></h1>
+      <p class="tagline intro" style="animation-delay:.5s">Like it do it <img src="assets/img/mark.svg" alt=""> for a better life</p>
+      <div class="hero__cta intro" style="animation-delay:.7s">
+        <a class="btn btn--primary" href="#mission"><span data-i18n="cta.explore">Khám phá Freccia</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn--ghost" href="#contact" data-i18n="cta.contact">Liên hệ hợp tác</a>
       </div>
-      <img class="hero-mark rv" src="assets/mark-light.png" alt="JINXIN logo mark">
     </div>
-    <div class="scroll-hint">Scroll</div>
-  </div>
+    <a class="scroll-hint" href="#mission" aria-label="Cuộn xuống"></a>
+  </section>
 
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="wrap">
-      <div class="about-grid">
-        <div class="body">
-          <div class="eyebrow dark rv">About us</div>
-          <h2 class="rv" style="margin-bottom:28px">A technology company focused on mobile apps and games.</h2>
-          <p class="rv">Founded in Hong Kong in 2024, HK JINXIN DEVELOPMENT LIMITED (香港錦鑫發展有限公司) is a technology company specializing in the design, development and global publishing of mobile applications and games on Android and iOS.</p>
-          <p class="rv">We combine product craftsmanship with data-driven growth: every app we build starts from a real user need, is shaped by careful design, and is improved continuously through measurement and feedback.</p>
-          <p class="rv">Our goal is straightforward — to create reliable, high-quality apps and games that people around the world enjoy every day.</p>
-        </div>
-        <aside class="facts rv">
-          <h3>Company information</h3>
-          <dl>
-            <div><dt>Legal name</dt><dd>HK JINXIN DEVELOPMENT LIMITED</dd></div>
-            <div><dt>Chinese name</dt><dd>香港錦鑫發展有限公司</dd></div>
-            <div><dt>Type</dt><dd>Private company limited by shares</dd></div>
-            <div><dt>Incorporated</dt><dd>16 January 2024, Hong Kong</dd></div>
-            <div><dt>Business Reg. No.</dt><dd>76126624</dd></div>
-            <div><dt>Registered office</dt><dd>Room A27, 24/F, Prince Industrial Building, 706 Prince Edward Road East, San Po Kong, Kowloon, Hong Kong</dd></div>
-          </dl>
-        </aside>
+  <!-- MISSION & VISION -->
+  <section class="section mv" id="mission">
+    <div class="section__bg" style="background-image:url(assets/img/bg_mission.webp)" aria-hidden="true"></div>
+    <canvas class="fx-canvas" data-particles="soft" aria-hidden="true"></canvas>
+    <div class="wrap section__in">
+      <h2 class="h2 grad-text reveal" data-i18n="mv.title">Sứ mệnh &amp; Tầm nhìn</h2>
+      <p class="lead reveal" style="--d:.1s" data-i18n="mv.lead">Freccia mang trong mình khát vọng vươn tới mục tiêu một cách hiệu quả và quyết đoán. Chúng tôi luôn mong muốn đem đến những công nghệ mới nhất, những trải nghiệm tuyệt vời nhất cho người dùng.</p>
+      <div class="mv__grid">
+        <article class="card reveal" style="--d:.15s">
+          <img src="assets/img/mission.svg" alt="">
+          <h3 data-i18n="mv.m">Sứ mệnh</h3>
+          <p data-i18n="mv.mt">Nâng tầm chất lượng cuộc sống bằng những ứng dụng thông minh, đơn giản, hiệu quả.</p>
+        </article>
+        <article class="card reveal" style="--d:.3s">
+          <img src="assets/img/vision.svg" alt="" style="animation-delay:-2.5s">
+          <h3 data-i18n="mv.v">Tầm nhìn</h3>
+          <p data-i18n="mv.vt">Trở thành tập đoàn công nghệ hàng đầu Việt Nam và vươn mình ra thế giới. Phát triển mạnh mẽ không chỉ trong lĩnh vực ứng dụng mà còn tham gia vào nhiều lĩnh vực khác như giải trí, kinh doanh.</p>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- WHAT WE DO -->
-  <section id="what-we-do" class="caps">
-    <div class="wrap">
-      <div class="sec-head">
-        <div>
-          <div class="eyebrow dark rv">What we do</div>
-          <h2 class="rv">From first idea to every screen.</h2>
-        </div>
-        <p class="rv">We own the full lifecycle of our products — from concept and engineering to launch, growth and long-term operation — so every detail meets our standard.</p>
-      </div>
-      <div class="cap-grid">
-        <div class="cap rv">
-          <div class="num">01</div>
-          <svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10 18.5h4"/></svg>
-          <h3>App &amp; Game Development</h3>
-          <p>Android and iOS apps and casual games engineered for performance, stability and an engaging user experience.</p>
-        </div>
-        <div class="cap rv">
-          <div class="num">02</div>
-          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg>
-          <h3>Global Publishing</h3>
-          <p>Launching and localizing our apps and games on Google Play and the App Store for users across many countries and languages.</p>
-        </div>
-        <div class="cap rv">
-          <div class="num">03</div>
-          <svg viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M6 16l4-5 4 3 5-7"/><path d="M15 7h4v4"/></svg>
-          <h3>Growth &amp; Marketing</h3>
-          <p>Performance marketing, store optimization and audience insight to help the right users discover our products.</p>
-        </div>
-        <div class="cap rv">
-          <div class="num">04</div>
-          <svg viewBox="0 0 24 24"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg>
-          <h3>Data &amp; Analytics</h3>
-          <p>Measuring quality, engagement and business performance to make every release better than the last.</p>
-        </div>
+  <!-- DEVELOPMENT DIRECTION -->
+  <section class="section dir" id="direction">
+    <div class="section__bg" style="background-image:url(assets/img/bg_direction.webp)" aria-hidden="true"></div>
+    <canvas class="fx-canvas" data-particles="soft" aria-hidden="true"></canvas>
+    <div class="wrap section__in">
+      <div class="tl" id="tl">
+        <h2 class="h2 grad-text tl__title reveal" data-i18n-html="dir.title">Định hướng<br>phát triển</h2>
+        <article class="card tl__card reveal" style="left:0;top:156px;width:508px">
+          <span class="mdot" aria-hidden="true"></span>
+          <h3 data-i18n="dir.1">Vươn cao</h3>
+          <p data-i18n="dir.1t">Như cây cao chứa rất nhiều tán lá, chúng tôi phát triển mạnh mẽ không chỉ trong lĩnh vực ứng dụng Android, mà còn thử sức với các lĩnh vực khác như game, ứng dụng iOS. Đa dạng sản phẩm, đa dạng ngành nghề, mang tới cho người dùng những sản phẩm chất lượng, tiện ích, dễ sử dụng với độ sáng tạo cao. Ngoài ra còn mở ra cơ hội việc làm cho hàng trăm hàng ngàn con người.</p>
+        </article>
+        <article class="card tl__card reveal" style="left:532px;top:414px;width:419px">
+          <span class="mdot" aria-hidden="true"></span>
+          <h3 data-i18n="dir.2">Đón nắng</h3>
+          <p data-i18n="dir.2t">Đẩy mạnh sản xuất, đa dạng sản phẩm, mở rộng từ số lượng sản phẩm, chất lượng sản phẩm cho tới số lượng nhân sự và chất lượng nhân sự.</p>
+        </article>
+        <article class="card tl__card reveal" style="left:89px;top:551px;width:418px">
+          <span class="mdot" aria-hidden="true"></span>
+          <h3 data-i18n="dir.3">Bám rễ</h3>
+          <p data-i18n="dir.3t">Bắt đầu thành lập công ty, hoạt động với những nhân sự đầu tiên, sản xuất ứng dụng với quy trình làm việc cụ thể, chuyên nghiệp. Sản phẩm đưa ra thị trường được lên kế hoạch rõ ràng, kiểm thử chặt chẽ, đảm bảo mang tới những sản phẩm chất lượng tốt nhất.</p>
+        </article>
+        <article class="card tl__card reveal" style="left:610px;top:735px;width:330px">
+          <span class="mdot" aria-hidden="true"></span>
+          <h3 data-i18n="dir.4">Ươm mầm</h3>
+          <p data-i18n="dir.4t">Sản xuất các ứng dụng đơn giản nhưng cần thiết trong cuộc sống hằng ngày, tạo nền móng cho việc phát triển sau này.</p>
+        </article>
+        <svg class="tl__svg" id="tlSvg" aria-hidden="true">
+          <defs>
+            <linearGradient id="tlG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#72BF44"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+            <linearGradient id="dotG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#39B54A"/><stop offset="1" stop-color="#00786B"/></linearGradient>
+          </defs>
+        </svg>
+        <div class="tl__root" id="tlRoot" aria-hidden="true"></div>
       </div>
     </div>
   </section>
-
 
   <!-- PARTNERS -->
-  <section id="partners" class="partners">
+  <section class="section partners" id="partners">
     <div class="wrap">
-      <div class="sec-head">
-        <div>
-          <div class="eyebrow dark rv">Partners &amp; platforms</div>
-          <h2 class="rv">The partners we grow with.</h2>
-        </div>
-        <p class="rv">We have worked with leading advertising, monetization and media partners to publish, grow and monetize our products worldwide.</p>
-      </div>
-      <div class="p-grid">
-        <div class="p-item rv"><span>Google Ads</span><small>User acquisition</small></div>
-        <div class="p-item rv"><span>Google AdMob</span><small>Monetization</small></div>
-        <div class="p-item rv"><span>Meta</span><small>Advertising</small></div>
-        <div class="p-item rv"><span>Pangle</span><small>Monetization</small></div>
-        <div class="p-item rv"><span>Mintegral</span><small>Advertising &amp; monetization</small></div>
-        <div class="p-item rv"><span>Net Link</span><small>Partner</small></div>
-        <div class="p-item rv"><span>Blue Media</span><small>Media partner</small></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PRINCIPLES -->
-  <section id="principles">
-    <div class="wrap">
-      <div class="sec-head">
-        <div>
-          <div class="eyebrow dark rv">Our principles</div>
-          <h2 class="rv">What guides our work.</h2>
-        </div>
-        <p class="rv">These commitments shape every decision we make, from the first line of code to the way we support our users.</p>
-      </div>
-      <div class="prin-grid">
-        <div class="prin rv">
-          <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
-          <div><h3>Privacy by design</h3><p>We collect only what an app genuinely needs, are transparent about it, and follow Google Play and App Store policies.</p></div>
-        </div>
-        <div class="prin rv">
-          <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17l-5.9 3.2 1.3-6.6L2.5 9l6.6-.8z"/></svg></div>
-          <div><h3>Quality first</h3><p>Fast, stable and intuitive apps — tested thoroughly on real devices before they reach our users.</p></div>
-        </div>
-        <div class="prin rv">
-          <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 6-6"/></svg></div>
-          <div><h3>Data-informed decisions</h3><p>We let evidence, not assumptions, guide what we build next and how we improve it.</p></div>
-        </div>
-        <div class="prin rv">
-          <div class="ico"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
-          <div><h3>Responsive support</h3><p>Every user message matters. We respond to feedback and support requests promptly and respectfully.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="band">
-    <div class="wrap">
-      <blockquote class="rv">“Great apps and games are built with <em>patience, precision</em> and genuine respect for the people who use them.”</blockquote>
-    </div>
-  </div>
-
-  <!-- CONTACT -->
-  <section id="contact">
-    <div class="wrap">
-      <div class="sec-head">
-        <div>
-          <div class="eyebrow dark rv">Contact</div>
-          <h2 class="rv">Let's talk.</h2>
-        </div>
-        <p class="rv">For partnerships, business enquiries or user support, reach out and our team will get back to you as soon as possible.</p>
-      </div>
-      <div class="contact-grid">
-        <div class="c-card rv">
-          <div class="label">Email</div>
-          <div class="big"><a href="mailto:jinxhk.ltd@gmail.com">jinxhk.ltd@gmail.com</a></div>
-          <div class="sub">Business enquiries &amp; user support</div>
-        </div>
-        <div class="c-card rv">
-          <div class="label">Phone</div>
-          <div class="big"><a href="tel:+84879053359">+84 87 905 3359</a></div>
-          <div class="sub">Monday – Friday, 9:00 – 18:00 (GMT+7)</div>
-        </div>
-        <div class="c-card wide rv">
-          <div>
-            <div class="label">Registered office</div>
-            <p class="big" style="font-family:var(--font-head);font-size:20px;font-weight:500">Room A27, 24/F, Prince Industrial Building,<br>706 Prince Edward Road East, San Po Kong, Kowloon, Hong Kong</p>
-          </div>
-          <a class="btn btn-light" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Prince+Industrial+Building+706+Prince+Edward+Road+East+San+Po+Kong">View on map →</a>
-        </div>
+      <h2 class="h2 grad-text reveal" data-i18n="partners">Đối tác của chúng tôi</h2>
+      <div class="partners__bar reveal" style="--d:.15s">
+        <img src="assets/img/ic_partner_1.png" alt="Google Ads" width="178" height="32">
+        <img src="assets/img/ic_partner_2.png" alt="Google Play" width="155" height="32">
+        <img src="assets/img/ic_partner_3.png" alt="Google AdMob" width="190" height="32">
+        <img src="assets/img/ic_partner_4.png" alt="Facebook" width="160" height="32">
       </div>
     </div>
   </section>
 </main>
 
-<footer>
+<footer class="footer" id="contact">
   <div class="wrap">
-    <div class="f-top">
-      <div>
-        <img src="assets/logo-full-light.png" alt="JINXIN Development Limited">
-        <p>香港錦鑫發展有限公司<br>Business Registration No. 76126624</p>
+    <div class="footer__top">
+      <div class="footer__brand">
+        <img src="assets/img/logo.png" alt="Freccia">
+        <p>Like it do it — for a better life</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><img src="assets/img/ic_facebbook.svg" alt=""></a>
+          <a href="#" aria-label="Instagram"><img src="assets/img/ic_instagram.svg" alt=""></a>
+          <a href="#" aria-label="LinkedIn"><img src="assets/img/ic_linkedin.svg" alt=""></a>
+          <a href="#" aria-label="Twitter"><img src="assets/img/ic_twitter.svg" alt=""></a>
+        </div>
       </div>
-      <div>
-        <h4>Company</h4>
-        <a href="#about">About</a>
-        <a href="#what-we-do">What We Do</a>
-        <a href="#partners">Partners</a>
-        <a href="#principles">Principles</a>
-        <a href="#contact">Contact</a>
+      <div class="footer__links">
+        <b data-i18n="f.links">Liên kết</b>
+        <a href="#mission" data-i18n="nav.mission">Sứ mệnh</a>
+        <a href="#direction" data-i18n="nav.direction">Định hướng</a>
+        <a href="#partners" data-i18n="nav.partners">Đối tác</a>
+        <a href="refund-policy.html" data-i18n="nav.refund">Chính sách hoàn tiền</a>
+      <a href="privacy-policy.html" data-i18n="nav.privacy">Quyền riêng tư</a>
       </div>
-      <div>
-        <h4>Legal</h4>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Use</a>
-        <a href="refund.html">Refund Policy</a>
-        <a href="data-deletion.html">Data Deletion</a>
-        <a href="mailto:jinxhk.ltd@gmail.com">jinxhk.ltd@gmail.com</a>
+      <div class="footer__info">
+        <b data-i18n="f.company">CÔNG TY TNHH FRECCIA MOBILE VIỆT NAM</b>
+        <span><b data-i18n="f.addr">Địa chỉ:</b> Số 25-N02 Khu tái định cư Triều Khúc, Xã Tân Triều, Huyện Thanh Trì, Thành phố Hà Nội, Việt Nam</span>
+        <span><b data-i18n="f.tax">Mã số thuế:</b> 0110853850</span>
+        <span><b data-i18n="f.rep">Người đại diện:</b> Phạm Minh Trí</span>
+        <span><b data-i18n="f.phone">Số điện thoại:</b> <a href="tel:0792582126">0792582126</a></span>
+        <span><b>Email:</b> <a href="mailto:spfreccia@gmail.com">spfreccia@gmail.com</a></span>
       </div>
     </div>
-    <div class="f-bot">
-      <span>© <span id="yr">2026</span> HK JINXIN DEVELOPMENT LIMITED. All rights reserved.</span>
-      <span>Hong Kong SAR</span>
-    </div>
+    <div class="footer__copy">© <span id="year">2026</span>. <span data-i18n="f.copy">Bản quyền thuộc về Freccia.</span></div>
   </div>
 </footer>
 
-<script>
-  const nav=document.getElementById('nav');
-  const onScroll=()=>nav.classList.toggle('solid',window.scrollY>40);
-  onScroll();window.addEventListener('scroll',onScroll,{passive:true});
-  const links=document.getElementById('links');
-  document.getElementById('menuBtn').onclick=()=>{links.classList.toggle('open');nav.classList.add('solid')};
-  links.querySelectorAll('a').forEach(a=>a.onclick=()=>links.classList.remove('open'));
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-  document.getElementById('yr').textContent=new Date().getFullYear();
-</script>
+<button class="totop" id="totop" type="button" aria-label="Lên đầu trang"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+
+<script src="assets/js/main.js"></script>
 </body>
 </html>

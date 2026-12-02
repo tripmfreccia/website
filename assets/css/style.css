@@ -176,6 +176,13 @@ html[data-lang="en"] [data-l="vi"],html:not([data-lang="en"]) [data-l="en"]{disp
 .doc ul li{position:relative;padding-left:28px;color:#D3DAD6}
 .doc ul li::before{content:"";position:absolute;left:4px;top:.55em;width:10px;height:10px;border-radius:3px;background:var(--grad)}
 .doc ul.no li::before{background:none;border:2px solid #6B7570;border-radius:50%;width:8px;height:8px}
+.apps{list-style:none;margin:6px 0 18px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.apps li{padding:0!important}
+.apps li::before{display:none}
+.apps a{display:flex;flex-direction:column;gap:2px;height:100%;padding:12px 14px;border-radius:12px;background:var(--surface);border:1px solid var(--line);transition:border-color .2s,transform .2s}
+.apps a:hover{border-color:rgba(114,191,68,.5);transform:translateY(-2px)}
+.apps strong{font-size:14px;color:#fff;font-weight:600}
+.apps span{font-size:12px;color:#93A099;word-break:break-all}
 .note{padding:18px 20px;border-radius:12px;background:rgba(114,191,68,.08);border:1px solid rgba(114,191,68,.28);color:#E3F2D9;font-size:15px;margin:6px 0 16px}
 .note--warn{background:rgba(255,190,80,.07);border-color:rgba(255,190,80,.3);color:#F6E7C8}
 .steps{list-style:none;counter-reset:s;margin:6px 0 20px;padding:0;display:grid;gap:10px}
@@ -206,6 +213,7 @@ html[data-lang="en"] [data-l="vi"],html:not([data-lang="en"]) [data-l="en"]{disp
   .tl__root{position:relative;left:auto;top:auto;transform:none;width:100%;height:110px;margin-left:-36px;width:calc(100% + 36px)}
 }
 @media (min-width:1101px){.mdot{display:none}}
+@media (max-width:1180px) and (min-width:901px){.nav{gap:20px;font-size:13px}.phone>span:last-child{display:none}}
 @media (max-width:900px){
   .nav{position:fixed;top:var(--header);left:0;right:0;flex-direction:column;gap:0;padding:8px 24px 24px;background:rgba(0,0,0,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);transform:translateY(-12px);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
   .nav.open{opacity:1;transform:none;pointer-events:auto}

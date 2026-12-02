@@ -8,7 +8,7 @@
   /* ---------- i18n ---------- */
   var DICT = {
     en: {
-      'nav.home': 'Home', 'nav.mission': 'Mission', 'nav.direction': 'Direction', 'nav.partners': 'Partners', 'nav.refund': 'Refund Policy',
+      'nav.home': 'Home', 'nav.mission': 'Mission', 'nav.direction': 'Direction', 'nav.partners': 'Partners', 'nav.refund': 'Refund Policy', 'nav.privacy': 'Privacy Policy',
       'contact': 'Contact', 'cta.explore': 'Discover Freccia', 'cta.contact': 'Partner with us',
       'mv.title': 'Mission & Vision',
       'mv.lead': 'Freccia embodies the ambition to reach goals with precision and determination. We strive to bring the most cutting-edge technologies and deliver unparalleled experiences to our users.',
